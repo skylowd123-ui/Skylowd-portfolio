@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skylowd - Sekey Dzidepo | Graphic Designer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        /* Navigation */
+        nav {
+            background: #ff6b35;
+            padding: 1.5rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #667eea;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        /* Sections */
+        section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            color: #333;
+        }
+
+        /* About Section */
+        .about-content {
+            background: white;
+            padding: 3rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #666;
+        }
+
+        /* Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 300px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+
+        .gallery-caption {
+            padding: 1.5rem;
+        }
+
+        .gallery-caption h3 {
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .gallery-caption p {
+            color: #666;
+        }
+
+        /* Contact Form */
+        .contact-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: #333;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 3rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            width: 100%;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .social-links {
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        .social-links h3 {
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .social-links a {
+            display: inline-block;
+            margin: 0 1rem;
+            color: #667eea;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: #764ba2;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        .success-message {
+            display: none;
+            background: #d4edda;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+            border: 1px solid #c3e6cb;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-container {
+                padding: 0 1rem;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+            }
+
+            .nav-links {
+                gap: 0.8rem;
+                font-size: 0.9rem;
+            }
+
+            .hero {
+                min-height: 100vh;
+                padding: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .about-content {
+                padding: 2rem 1.5rem;
+            }
+
+            .contact-container {
+                padding: 2rem 1.5rem;
+            }
+
+            section {
+                padding: 3rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Skylowd</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Sekey Dzidepo</h1>
+        <p>Graphic Designer</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <p>
+                Hello! I'm Sekey Dzidepo, a passionate graphic designer with a keen eye for detail and a love for creating visually compelling designs. With years of experience in the industry, I specialize in bringing ideas to life through innovative design solutions.
+            </p>
+            <p style="margin-top: 1rem;">
+                My work spans across branding, digital design, print media, and everything in between. I believe in the power of great design to communicate messages effectively and create lasting impressions. Whether it's crafting a unique brand identity or designing engaging marketing materials, I'm committed to delivering excellence in every project.
+            </p>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <h2>My Portfolio</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://i.ibb.co/gMVb1h7N/20251016-233715.jpg" alt="Skincare Product Advertisement" style="width: 100%; height: 300px; object-fit: cover;">
+                <div class="gallery-caption">
+                    <h3>Product Advertisement</h3>
+                    <p>Radiantskin and Wellness Wave Collection - Skincare brand marketing design</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://i.ibb.co/4ZhRMdQY/20251001-095722.jpg" alt="Birthday Celebration Design" style="width: 100%; height: 300px; object-fit: cover;">
+                <div class="gallery-caption">
+                    <h3>Celebration Graphics</h3>
+                    <p>Elegant birthday celebration design with custom typography and floral elements</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://i.ibb.co/gMK3YYtR/20250912-101014.jpg" alt="Design Project" style="width: 100%; height: 300px; object-fit: cover;">
+                <div class="gallery-caption">
+                    <h3>Creative Design</h3>
+                    <p>Custom graphic design with vibrant colors and modern aesthetics</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://i.ibb.co/bgfmzFxG/20250915-151026.png" alt="Brand Design" style="width: 100%; height: 300px; object-fit: cover;">
+                <div class="gallery-caption">
+                    <h3>Brand Identity</h3>
+                    <p>Professional branding and visual identity design</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://i.ibb.co/bMtBDyGt/20251026-033157.jpg" alt="Marketing Design" style="width: 100%; height: 300px; object-fit: cover;">
+                <div class="gallery-caption">
+                    <h3>Marketing Materials</h3>
+                    <p>Eye-catching promotional and marketing design</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://i.ibb.co/Q3LjjmG0/20251026-033139.jpg" alt="Digital Design" style="width: 100%; height: 300px; object-fit: cover;">
+                <div class="gallery-caption">
+                    <h3>Digital Graphics</h3>
+                    <p>Modern digital design for social media and online platforms</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://i.ibb.co/xq7p0jyt/20251026-033117.jpg" alt="Creative Project" style="width: 100%; height: 300px; object-fit: cover;">
+                <div class="gallery-caption">
+                    <h3>Creative Project</h3>
+                    <p>Innovative design solution with unique visual approach</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://i.ibb.co/8DnpJf1R/IMG-20251021-WA0107.jpg" alt="Sekey Dzidepo" style="width: 100%; height: 300px; object-fit: cover;">
+                <div class="gallery-caption">
+                    <h3>Meet The Designer</h3>
+                    <p>Sekey Dzidepo - Passionate graphic designer bringing ideas to life</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://i.ibb.co/Q7FmHdqX/IMG-20251018-WA0072.jpg" alt="Sekey Dzidepo Portfolio" style="width: 100%; height: 300px; object-fit: cover;">
+                <div class="gallery-caption">
+                    <h3>Behind The Designs</h3>
+                    <p>Creating visual stories through innovative graphic design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <div class="contact-container">
+            <div class="success-message" id="successMessage">
+                Thank you for your message! I'll get back to you soon.
+            </div>
+            <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contactForm">
+                <input type="hidden" name="form-name" value="contact">
+                <p style="display: none;">
+                    <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+                </p>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+            <div class="social-links">
+                <h3>Connect With Me</h3>
+                <a href="https://wa.me/233545338489" target="_blank">📱 WhatsApp</a>
+                <a href="https://instagram.com/skyl_owd" target="_blank">📷 Instagram: @skyl_owd</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Skylowd - Sekey Dzidepo. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
