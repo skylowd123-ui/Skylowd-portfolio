@@ -26,8 +26,7 @@
 All 9 are still hosted **only** on ImgBB and await the owner's original files.
 
 > **Correction applied (2026-08-24):** Two candidate files that had been
-> pulled from other people's public GitHub repositories
-> (`1stRadiant/mhizhaEvents`, `LUCAS00yvl/natyyyy`) were **removed** — the
+> pulled from other people's public GitHub repositories were **removed** — the
 > owner confirmed they are NOT their images. Nothing from other repositories
 > is used or referenced in this project. Only images the owner personally
 > provides (or that are verifiably from the original portfolio) will be used.
